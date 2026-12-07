@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>4OGET ESPORTS</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#071328" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>  --green: #22c55e;
+      --green-hover: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1e1b4b 0%, var(--bg-dark) 60%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 28px 20px 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.15);
+      color: #fb923c;
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .app-icon {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 18px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #f97316, #ef4444);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 16px 36px rgba(249, 115, 22, 0.35);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      max-width: 580px;
+      margin: 0 auto 28px;
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .cta-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--green), var(--green-hover));
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 16px 34px;
+      border-radius: 14px;
+      min-width: 240px;
+      box-shadow: 0 12px 28px rgba(34, 197, 94, 0.35);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(34, 197, 94, 0.45);
+    }
+
+    .download-btn:active {
+      transform: scale(0.98);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Features Grid */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Install Steps */
+    .install-box {
+      margin-top: 24px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+
+    .install-box h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .install-box ol {
+      padding-left: 20px;
+      color: #d1d5db;
+      font-size: 14px;
+    }
+
+    .install-box li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">ESPORTS & GAMING TOURNAMENTS</div>
+      <div class="app-icon">KG</div>
+      <h1>KhelGalli App</h1>
+      <p class="subtitle">
+        Rozana custom tournaments khelein, live match updates paayein, aur apne gameplay ko agle level par le jaayein.
+      </p>
+
+      <div class="cta-box">
+        <!-- BAAD MEIN APNA APP LINK YAHAN HREF MEIN ADD KAREIN -->
+        <a id="app-download-link" href="#download-link" download="khelgalli.apk" class="download-btn">
+          Download Now!
+        </a>
+        <div class="meta">Android APK • Fast Direct Download • Version 1.0</div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>Daily Tournaments</h3>
+        <p>Aasaan registration aur clear match schedules ke saath roz naye competitions mein hissa lein.</p>
+      </div>
+      <div class="card">
+        <h3>Instant Match Info</h3>
+        <p>Room details, timings, aur rules ek hi jagah clean aur fast experience ke saath dekhein.</p>
+      </div>
+      <div class="card">
+        <h3>Mobile-First Design</h3>
+        <p>Har Android screen par smooth chalne wala halka aur responsive interface.</p>
+      </div>
+    </section>
+
+    <section class="install-box">
+      <h2>App Install Kaise Karein</h2>
+      <ol>
+        <li>Upar <strong>Download Now!</strong> button par tap karein.</li>
+        <li>Phone ke notification bar ya Downloads mein APK file download hone dein.</li>
+        <li>Downloaded file par tap karein aur agar phone puche toh <strong>Install unknown apps</strong> allow karke install kar lein.</li>
+      </ol>
+    </section>
+
+    <footer>
+      © 2026 KhelGalli. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>

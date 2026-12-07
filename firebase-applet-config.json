@@ -1,0 +1,11 @@
+{
+  "projectId": "oget-esports",
+  "appId": "1:990274633684:web:e9ffe4277c30455f97e041",
+  "apiKey": "AIzaSyB7ANVuloPRqTzfA2AnYAXk0xgApsKY8AQ",
+  "authDomain": "oget-esports.firebaseapp.com",
+  "databaseURL": "https://oget-esports-default-rtdb.firebaseio.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "oget-esports.firebasestorage.app",
+  "messagingSenderId": "990274633684",
+  "measurementId": "G-1HBT9FF68S"
+}
